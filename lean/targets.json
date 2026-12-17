@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-003548-A916-CountableEdgeColoringAtTheSuccessorOfAlephOmega",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "fdc3a1311de8ae843e969dc4b53803ebf1dc7f88d6112cd86570b8507fe9f2be",
+      "source": {
+        "revision": "80242726d6ece23573a43fb8c20c8aaed34585e6",
+        "path": "README.md",
+        "sha256": "ba29a5c2c595ebcf46114b48bbbd1c743edf6b8e959c6aa2a3bd81606ce3a535",
+        "authors": [
+          "Paul Erdős",
+          "András Hajnal",
+          "Richard Rado"
+        ],
+        "locator": "Unsolved problems in set theory, Section 3.1, printed p. 21 (PDF p. 5), Problem 5 (Erdős, Hajnal, Rado). The definition of Symbol I is on printed p. 19 (PDF p. 3).",
+        "prior_credit": "Paul Erdős, András Hajnal and Richard Rado proved the desired negative relation under the generalized continuum hypothesis. Shimon Garti, Yair Hayut and Saharon Shelah established relative consistency with failure of the local cardinal arithmetic equality at aleph omega.\n保罗·埃尔德什、安德拉什·哈伊瑙尔和理查德·拉多在广义连续统假设下证明了这一负分拆关系。希蒙·加尔蒂、亚伊尔·哈尤特和萨哈龙·谢拉证明了阿列夫欧米伽处的局部基数算术等式失效时该关系成立的相对一致性。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Put $\\kappa=\\aleph_{\\omega+1}$. Does there exist a set $X$ of cardinality $\\kappa$ and a coloring $c\\colon [X]^2\\to\\mathbb{N}$ with both of the following properties?\n\n1. Every subset $A\\subseteq X$ of cardinality $\\kappa$ contains an edge of a color other than $0$.\n2. For every positive integer $n$, no three distinct vertices of $X$ have all three edges colored $n$.\n\nIn partition notation the assertion is\n$$\n\\aleph_{\\omega+1}\\nrightarrow\\bigl(\\aleph_{\\omega+1},(3)_{\\aleph_0}\\bigr)^2.\n$$",
+          "title": "Countable edge coloring at the successor of aleph omega",
+          "value": "The formal statement specifies the full cardinal size and the different forbidden configurations for color zero and the positive colors. It makes the ZFC existence question precise."
+        },
+        "zh": {
+          "statement": "令 $\\kappa=\\aleph_{\\omega+1}$。是否存在一个基数为 $\\kappa$ 的集合 $X$ 和染色 $c\\colon [X]^2\\to\\mathbb{N}$，同时满足以下两个条件？\n\n1. 每个基数为 $\\kappa$ 的子集 $A\\subseteq X$ 都包含一条颜色非 $0$ 的边。\n2. 对每个正整数 $n$，$X$ 中任意三个不同顶点的三条边不能全染成颜色 $n$。\n\n用分拆记号表示，该命题为\n$$\n\\aleph_{\\omega+1}\\nrightarrow\\bigl(\\aleph_{\\omega+1},(3)_{\\aleph_0}\\bigr)^2.\n$$",
+          "title": "阿列夫欧米伽的后继基数上的可数边染色",
+          "value": "形式化明确了顶点集的基数，以及零号颜色与正整数颜色各自禁止的构型，由此精确表达 ZFC 中的存在性问题。"
+        }
+      }
+    }
+  }
 }
